@@ -1,0 +1,28 @@
+[project]
+name = "snippmeg"
+version = "0.1.0"
+description = "Serverless Wi-Fi bridge for Yale Doorman using ESP32 (MicroPython), ntfy.sh E2EE, and BLE provisioning"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "GPL-3.0-or-later" }
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.6.0",
+]
+key-extractor = [
+    "yalexs>=8.0.0",
+    "qrcode>=7.4",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "firmware/tests"]
