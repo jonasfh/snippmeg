@@ -23,3 +23,5 @@ firmware/config.json
 *.bin
 tools/web-config/firmware_bundle.json
 tools/web-config/checksums.txt
+
+.worktrees/
